@@ -1,0 +1,17 @@
+patient_id,patient_name,age_group,region,session_id,activity_type,category,difficulty_level,accuracy_pct,response_time_sec,errors_count,completed,session_timestamp,memory_score,attention_score,consistency_score,recommended_next_difficulty
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1001,Memory_Match,Visual_Recall,Easy,90,14.2,1,True,2026-08-30 10:15:00,88,85,92,Medium
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1002,Pattern_Recall,Attention,Medium,75,18.5,3,True,2026-08-31 11:00:00,78,74,85,Medium
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1003,Memory_Match,Visual_Recall,Medium,85,12.8,2,True,2026-09-01 09:45:00,86,84,89,Medium
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1004,Memory_Match,Visual_Recall,Medium,92,10.5,1,True,2026-09-02 10:30:00,91,89,90,Advanced
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1005,Object_Recognition,Semantic,Advanced,70,22.4,4,True,2026-09-03 16:20:00,72,68,80,Medium
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1006,Memory_Match,Visual_Recall,Medium,88,11.2,1,True,2026-09-04 10:05:00,89,86,91,Medium
+P001,Bhaben Baruah,70-75,Guwahati_Assam,SES-1007,Pattern_Recall,Attention,Medium,82,15.1,2,True,2026-09-05 11:15:00,84,82,88,Medium
+P002,Anjali Devi,65-70,Shillong_Meghalaya,SES-2001,Memory_Match,Visual_Recall,Easy,95,9.8,0,True,2026-09-01 08:30:00,94,92,96,Medium
+P002,Anjali Devi,65-70,Shillong_Meghalaya,SES-2002,Memory_Match,Visual_Recall,Medium,88,13.4,2,True,2026-09-02 09:00:00,87,85,90,Advanced
+P002,Anjali Devi,65-70,Shillong_Meghalaya,SES-2003,Memory_Match,Visual_Recall,Advanced,80,17.2,3,True,2026-09-03 08:45:00,82,78,86,Advanced
+P003,Tsering Lhamo,75-80,Tawang_Arunachal,SES-3001,Memory_Match,Visual_Recall,Easy,60,28.0,6,True,2026-09-01 14:00:00,58,52,70,Easy
+P003,Tsering Lhamo,75-80,Tawang_Arunachal,SES-3002,Memory_Match,Visual_Recall,Easy,68,24.5,4,True,2026-09-02 14:30:00,65,60,72,Easy
+P003,Tsering Lhamo,75-80,Tawang_Arunachal,SES-3003,Pattern_Recall,Attention,Easy,62,26.1,5,True,2026-09-03 15:10:00,61,58,71,Easy
+P004,Malsawma Lushai,70-75,Aizawl_Mizoram,SES-4001,Memory_Match,Visual_Recall,Medium,84,14.8,2,True,2026-09-02 10:00:00,83,81,87,Medium
+P004,Malsawma Lushai,70-75,Aizawl_Mizoram,SES-4002,Pattern_Recall,Attention,Medium,86,13.2,1,True,2026-09-03 10:30:00,85,84,89,Medium
+P005,Rongsenba Ao,68-72,Kohima_Nagaland,SES-5001,Memory_Match,Visual_Recall,Easy,92,11.0,1,True,2026-09-03 11:00:00,90,88,93,Medium
